@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600" role="img" aria-label="Promosi Produk">
+  <rect width="900" height="1600" fill="#282C20"/>
+  <g stroke="#33382A" stroke-width="1.5"><line x1="150" y1="0" x2="150" y2="1600"/><line x1="300" y1="0" x2="300" y2="1600"/><line x1="450" y1="0" x2="450" y2="1600"/><line x1="600" y1="0" x2="600" y2="1600"/><line x1="750" y1="0" x2="750" y2="1600"/><line x1="0" y1="150" x2="900" y2="150"/><line x1="0" y1="300" x2="900" y2="300"/><line x1="0" y1="450" x2="900" y2="450"/><line x1="0" y1="600" x2="900" y2="600"/><line x1="0" y1="750" x2="900" y2="750"/><line x1="0" y1="900" x2="900" y2="900"/><line x1="0" y1="1050" x2="900" y2="1050"/><line x1="0" y1="1200" x2="900" y2="1200"/><line x1="0" y1="1350" x2="900" y2="1350"/><line x1="0" y1="1500" x2="900" y2="1500"/></g>
+  
+      <rect x="300" y="560" width="300" height="560" rx="18" fill="none" stroke="#F4F4ED" stroke-width="3"/>
+      <rect x="300" y="780" width="300" height="340" rx="0" fill="#D2FF00"/>
+      <line x1="450" y1="240" x2="450" y2="780" stroke="#F4F4ED" stroke-width="3"/>
+      <circle cx="450" cy="240" r="12" fill="#D2FF00"/>
+      <text x="450" y="1340" text-anchor="middle" font-family="'Mona Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="120" letter-spacing="-4" fill="#F4F4ED">3 DETIK</text>
+  
+  <text x="54" y="1546" text-anchor="start" font-family="'Mona Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="23" letter-spacing="0.92" fill="#B4B8A5">PROMOSI PRODUK</text>
+  <text x="846" y="1546" text-anchor="end" font-family="'Mona Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="23" letter-spacing="0.92" fill="#B4B8A5">9:16</text>
+</svg>
